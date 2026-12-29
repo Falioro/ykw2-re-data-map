@@ -36,6 +36,9 @@ ram_*.bin
 *.rep/
 
 # Divers
+.env
+.env.*
+!.env.example
 *.log
 __pycache__/
 *.pyc

@@ -3,6 +3,16 @@
 Toutes les évolutions notables de **ykw2-re-data-map** sont consignées ici.  
 Le format suit [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) et [Semantic Versioning](https://semver.org/lang/fr/).
 
+## [1.1.1] - 2026-12-29
+
+### Ajouté
+
+- Pack collaboration & sécurité `github-project-blueprint` : `SECURITY.md`, `.github/CODEOWNERS`, `.github/PULL_REQUEST_TEMPLATE.md` et `.github/ISSUE_TEMPLATE/{bug_report.yml,feature_request.yml,config.yml}`.
+
+### Modifié
+
+- `.gitignore` : ajout des motifs d'exclusion `.env` / `.env.*`.
+
 ## [1.1.0] - 2026-12-22
 
 ### Ajouté
