@@ -100,7 +100,7 @@ def footer_encoding(buf: bytes) -> str:
     """Retourne l'encodage déclaré par le pied T2b (`utf-8` ou `cp932`)."""
     if not has_footer(buf):
         return "cp932"
-    enc_flag = buf[len(buf) - 0x0B]
+    enc_flag = buf[len(buf) - 0x0A]
     return "utf-8" if enc_flag == 1 else "cp932"
 
 

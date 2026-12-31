@@ -82,7 +82,7 @@ def build_synthetic_cfgbin(
 
     # Footer T2b
     enc_flag = 1 if encoding == "utf-8" else 0
-    footer = struct.pack("<IBBBB", FOOTER_MAGIC, 0xFE, enc_flag, 0, 0) + b"\x01\x00" + b"\xFF" * 6
+    footer = struct.pack("<IBBBB", FOOTER_MAGIC, 0xFE, 0x01, enc_flag, 0) + b"\x01\x00" + b"\xFF" * 6
     return bytes(body + ktable + footer)
 
 

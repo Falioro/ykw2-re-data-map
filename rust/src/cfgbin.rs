@@ -136,7 +136,7 @@ pub fn footer_encoding(buf: &[u8]) -> &'static str {
     if !has_footer(buf) {
         return "cp932";
     }
-    if buf[buf.len() - 0x0B] == 1 {
+    if buf[buf.len() - 0x0A] == 1 {
         "utf-8"
     } else {
         "cp932"
